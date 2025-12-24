@@ -1,0 +1,322 @@
+═══════════════════════════════════════════════════════════════════
+  PHASE-BY-PHASE FOLDER STRUCTURE
+  What to deliver in each ZIP file
+═══════════════════════════════════════════════════════════════════
+
+PHASE 1: FOUNDATION
+═══════════════════════════════════════════════════════════════════
+ICT_Pro_EA_Phase1.zip
+├── README.txt
+├── TESTING.txt
+├── Experts/
+│   └── ICT_Pro_EA.mq5
+└── Include/
+    └── ICT_Pro/
+        ├── Common.mqh
+        ├── Enums.mqh
+        └── Core/
+            ├── BrokerAdapter.mqh
+            └── HUD.mqh
+
+PHASE 2: TIME SYSTEM
+═══════════════════════════════════════════════════════════════════
+ICT_Pro_EA_Phase2.zip
+├── README.txt
+├── TESTING.txt
+├── CHANGELOG.txt
+├── Experts/
+│   └── ICT_Pro_EA.mq5          (updated)
+└── Include/
+    └── ICT_Pro/
+        ├── Common.mqh
+        ├── Enums.mqh
+        ├── Core/
+        │   ├── BrokerAdapter.mqh
+        │   └── HUD.mqh         (updated)
+        └── Time/               (NEW!)
+            ├── TimeManager.mqh
+            ├── KillZones.mqh
+            └── SessionManager.mqh
+
+PHASE 3: RISK & SAFETY
+═══════════════════════════════════════════════════════════════════
+ICT_Pro_EA_Phase3.zip
+├── README.txt
+├── TESTING.txt
+├── CHANGELOG.txt
+├── Experts/
+│   └── ICT_Pro_EA.mq5          (updated)
+└── Include/
+    └── ICT_Pro/
+        ├── Common.mqh
+        ├── Enums.mqh
+        ├── Core/
+        │   ├── BrokerAdapter.mqh
+        │   └── HUD.mqh         (updated)
+        ├── Time/
+        │   ├── TimeManager.mqh
+        │   ├── KillZones.mqh
+        │   └── SessionManager.mqh
+        └── Risk/               (NEW!)
+            ├── RiskManager.mqh
+            └── PropFirmSafety.mqh
+
+PHASE 4: FILTERS
+═══════════════════════════════════════════════════════════════════
+ICT_Pro_EA_Phase4.zip
+├── README.txt
+├── TESTING.txt
+├── CHANGELOG.txt
+├── Experts/
+│   └── ICT_Pro_EA.mq5          (updated)
+└── Include/
+    └── ICT_Pro/
+        ├── Common.mqh
+        ├── Enums.mqh
+        ├── Core/
+        │   ├── BrokerAdapter.mqh
+        │   └── HUD.mqh         (updated)
+        ├── Time/
+        │   ├── TimeManager.mqh
+        │   ├── KillZones.mqh
+        │   └── SessionManager.mqh
+        ├── Risk/
+        │   ├── RiskManager.mqh
+        │   └── PropFirmSafety.mqh
+        └── Filters/            (NEW!)
+            ├── SpreadFilter.mqh
+            ├── VolatilityFilter.mqh
+            └── NewsFilter.mqh (optional)
+
+PHASE 5: MARKET STRUCTURE
+═══════════════════════════════════════════════════════════════════
+ICT_Pro_EA_Phase5.zip
+├── README.txt
+├── TESTING.txt
+├── CHANGELOG.txt
+├── Experts/
+│   └── ICT_Pro_EA.mq5          (updated)
+└── Include/
+    └── ICT_Pro/
+        ├── Common.mqh
+        ├── Enums.mqh
+        ├── Core/
+        │   ├── BrokerAdapter.mqh
+        │   └── HUD.mqh         (updated)
+        ├── Time/...
+        ├── Risk/...
+        ├── Filters/...
+        └── Structure/          (NEW!)
+            ├── StructureDetector.mqh
+            ├── BiasAnalyzer.mqh
+            └── DisplacementDetector.mqh
+
+PHASE 6: LIQUIDITY & PD ARRAYS
+═══════════════════════════════════════════════════════════════════
+ICT_Pro_EA_Phase6.zip
+├── README.txt
+├── TESTING.txt
+├── CHANGELOG.txt
+├── Experts/
+│   └── ICT_Pro_EA.mq5          (updated)
+└── Include/
+    └── ICT_Pro/
+        ├── Common.mqh
+        ├── Enums.mqh
+        ├── Core/...
+        ├── Time/...
+        ├── Risk/...
+        ├── Filters/...
+        ├── Structure/...
+        └── PriceDelivery/      (NEW!)
+            ├── LiquidityAnalyzer.mqh
+            ├── FairValueGap.mqh
+            ├── OrderBlock.mqh
+            ├── BreakerBlock.mqh
+            └── PremiumDiscount.mqh
+
+PHASE 7: TRADE MANAGEMENT
+═══════════════════════════════════════════════════════════════════
+ICT_Pro_EA_Phase7.zip
+├── README.txt
+├── TESTING.txt
+├── CHANGELOG.txt
+├── ERRORS_FIXED.txt           (Virtual SL/TP implementation)
+├── Experts/
+│   └── ICT_Pro_EA.mq5          (updated)
+└── Include/
+    └── ICT_Pro/
+        ├── Common.mqh
+        ├── Enums.mqh
+        ├── Core/...
+        ├── Time/...
+        ├── Risk/...
+        ├── Filters/...
+        ├── Structure/...
+        ├── PriceDelivery/...
+        └── Trading/            (NEW!)
+            ├── PositionMonitor.mqh  (Virtual SL/TP!)
+            ├── TradeManager.mqh
+            └── RMultipleManager.mqh
+
+PHASE 8: FIRST WORKING TRADER
+═══════════════════════════════════════════════════════════════════
+ICT_Pro_EA_Phase8.zip
+├── README.txt
+├── TESTING.txt
+├── CHANGELOG.txt
+├── TRADING_GUIDE.txt          (How to use the EA)
+├── Experts/
+│   └── ICT_Pro_EA.mq5          (COMPLETE TRADER!)
+└── Include/
+    └── ICT_Pro/
+        ├── Common.mqh
+        ├── Enums.mqh
+        ├── Core/...
+        ├── Time/...
+        ├── Risk/...
+        ├── Filters/...
+        ├── Structure/...
+        ├── PriceDelivery/...
+        ├── Trading/
+        │   ├── PositionMonitor.mqh
+        │   ├── TradeManager.mqh
+        │   ├── RMultipleManager.mqh
+        │   └── EntryEngine.mqh     (NEW!)
+        └── Models/             (NEW!)
+            ├── BaseModel.mqh
+            └── ICT2022Model.mqh
+
+PHASE 9: EXIT ENGINE
+═══════════════════════════════════════════════════════════════════
+ICT_Pro_EA_Phase9.zip
+├── README.txt
+├── TESTING.txt
+├── CHANGELOG.txt
+├── Experts/
+│   └── ICT_Pro_EA.mq5          (updated)
+└── Include/
+    └── ICT_Pro/
+        ├── ... (all previous)
+        └── Trading/
+            ├── PositionMonitor.mqh
+            ├── TradeManager.mqh
+            ├── RMultipleManager.mqh
+            ├── EntryEngine.mqh
+            └── ExitEngine.mqh  (NEW!)
+
+PHASE 10: ADDITIONAL MODELS (Optional)
+═══════════════════════════════════════════════════════════════════
+ICT_Pro_EA_Phase10.zip
+├── README.txt
+├── TESTING.txt
+├── CHANGELOG.txt
+├── MODEL_GUIDE.txt            (How each model works)
+├── Experts/
+│   └── ICT_Pro_EA.mq5          (updated with model selector)
+└── Include/
+    └── ICT_Pro/
+        ├── ... (all previous)
+        └── Models/
+            ├── BaseModel.mqh
+            ├── ICT2022Model.mqh
+            ├── SilverBulletModel.mqh   (NEW!)
+            ├── VenomModel.mqh          (NEW!)
+            ├── AMDModel.mqh            (NEW!)
+            ├── BreakerModel.mqh        (NEW!)
+            ├── BreadButterModel.mqh    (NEW!)
+            ├── SniperModel.mqh         (NEW!)
+            └── SessionDayModel.mqh     (NEW!)
+
+═══════════════════════════════════════════════════════════════════
+  DOCUMENTATION FILES
+═══════════════════════════════════════════════════════════════════
+
+README.txt (every phase):
+- What's in this phase
+- What's new from previous
+- Quick start instructions
+- Key features
+
+TESTING.txt (every phase):
+- How to test this phase
+- What to look for
+- Success criteria
+- Known limitations
+
+CHANGELOG.txt (Phase 2+):
+- What changed from previous phase
+- New files added
+- Files modified
+- Breaking changes (if any)
+
+ERRORS_FIXED.txt (when applicable):
+- Bugs fixed in this phase
+- Root cause explanation
+- How it was fixed
+
+═══════════════════════════════════════════════════════════════════
+  FINAL PRODUCTION DELIVERY
+═══════════════════════════════════════════════════════════════════
+
+ICT_Pro_EA_PRODUCTION.zip
+├── INSTALLATION.txt
+├── USER_MANUAL.txt
+├── TECHNICAL_REFERENCE.txt
+├── TROUBLESHOOTING.txt
+├── SETTINGS_PRESETS.txt
+├── Experts/
+│   └── ICT_Pro_EA.mq5
+└── Include/
+    └── ICT_Pro/
+        ├── Common.mqh
+        ├── Enums.mqh
+        ├── Core/
+        │   ├── BrokerAdapter.mqh
+        │   └── HUD.mqh
+        ├── Time/
+        │   ├── TimeManager.mqh
+        │   ├── KillZones.mqh
+        │   └── SessionManager.mqh
+        ├── Risk/
+        │   ├── RiskManager.mqh
+        │   └── PropFirmSafety.mqh
+        ├── Filters/
+        │   ├── SpreadFilter.mqh
+        │   ├── VolatilityFilter.mqh
+        │   └── NewsFilter.mqh
+        ├── Structure/
+        │   ├── StructureDetector.mqh
+        │   ├── BiasAnalyzer.mqh
+        │   └── DisplacementDetector.mqh
+        ├── PriceDelivery/
+        │   ├── LiquidityAnalyzer.mqh
+        │   ├── FairValueGap.mqh
+        │   ├── OrderBlock.mqh
+        │   ├── BreakerBlock.mqh
+        │   └── PremiumDiscount.mqh
+        ├── Trading/
+        │   ├── PositionMonitor.mqh
+        │   ├── TradeManager.mqh
+        │   ├── RMultipleManager.mqh
+        │   ├── EntryEngine.mqh
+        │   └── ExitEngine.mqh
+        └── Models/
+            ├── BaseModel.mqh
+            ├── ICT2022Model.mqh
+            ├── SilverBulletModel.mqh
+            ├── VenomModel.mqh
+            ├── AMDModel.mqh
+            ├── BreakerModel.mqh
+            ├── BreadButterModel.mqh
+            ├── SniperModel.mqh
+            └── SessionDayModel.mqh
+
+═══════════════════════════════════════════════════════════════════
+
+Total Files: ~35 files
+Total Phases: 10 phases
+Timeline: 3-4 weeks
+Each Phase: Working, testable EA
+
+═══════════════════════════════════════════════════════════════════
